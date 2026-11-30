@@ -18,7 +18,7 @@ profiles:
 
   - content: about_johnweaver.md
 
-  - content: about_durga.md
+  - content: about_rashi.md
 
   - content: about_past_members.md
 

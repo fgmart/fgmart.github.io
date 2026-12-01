@@ -20,6 +20,11 @@ profiles:
 
   - content: about_rashi.md
 
+  - align: right
+    image: HaileyMuniz_Headshot.jpg
+    content: about_hailey.md
+    image_circular: true
+
   - content: about_past_members.md
 
 ---

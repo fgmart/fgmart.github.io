@@ -14,13 +14,16 @@ profiles:
 
   - content: about_kayleigh.md
 
-  - content: about_nicole.md
+  - align: right
+    image: nicole-tian.jpg
+    content: about_nicole.md
+    image_circular: true
 
   - content: about_johnweaver.md
 
   - content: about_rashi.md
 
-  - align: right
+  - align: left
     image: HaileyMuniz_Headshot.jpg
     content: about_hailey.md
     image_circular: true
